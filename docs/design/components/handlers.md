@@ -616,7 +616,7 @@ blended score alone.
 
 v0.25 added a third signal, directory proximity, after Trial 10 of the
 [agentic efficiency
-benchmark](../../experiments/agentic-efficiency-benchmark.md) found that
+benchmark](../experiments/agentic-efficiency-benchmark.md#trial-10) found that
 when several candidates share a file's basename, raw path-edit-distance
 rewards a candidate that keeps the broken link's `../<dir>/` prefix shape
 over the correct same-directory candidate that drops it, and every

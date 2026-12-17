@@ -89,7 +89,7 @@ also caught real regressions this way (a plausible-but-wrong repoint, and a
 range-miscopy that corrupted a link), both since fixed and confirmed closed
 in later trials. Treat the numbers as directional, not a statistically
 powered study — see the doc's
-[Threats to validity](docs/design/experiments/agentic-efficiency-benchmark.md#threats-to-validity-call-these-out-alongside-results-dont-bury-them)
+[Threats to validity](docs/design/experiments/agentic-efficiency-benchmark.md#threats-to-validity)
 section for what to discount and why.
 
 ## LSP server

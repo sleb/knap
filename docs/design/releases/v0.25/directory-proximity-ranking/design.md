@@ -15,9 +15,8 @@ Covers the stories in this feature (bundled into the v0.25 release alongside
 An agent repointing a broken link with `knap lint --suggest` can trust that
 the top-ranked candidate is at least the best the ranking *can* tell — and
 knows when it can't tell at all. Trial 10 of the [agentic efficiency
-benchmark](../../../experiments/agentic-efficiency-benchmark.md) (see
-"Opportunities for improvement surfaced by Trial 10") found a reproducible
-ranking gap distinct from the one US-D20 (v0.16) closed:
+benchmark](../../../experiments/agentic-efficiency-benchmark.md#trial-10)
+found a reproducible ranking gap distinct from the one US-D20 (v0.16) closed:
 when several candidates share a file's basename, raw path-edit-distance
 rewards a candidate that keeps the broken link's `../<dir>/` prefix shape
 over the correct same-directory candidate that drops it, and since every
